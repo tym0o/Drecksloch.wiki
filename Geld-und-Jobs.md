@@ -1,20 +1,15 @@
-## Was Geld bringt
+## Geld
 
-| Was | Geld |
-|---|---|
-| Laster voll machen | 300 € |
-| Abladeplatz beliefern (ab Sumpftal) | 30 € pro m³ |
-| Baum fällen | 25 € |
-| Stamm verkaufen | 60 € |
-| Tanne umfahren | 15 € |
-| Fels sprengen | 60 € |
-| Trasse | Schotter 8 €/m, Teer 20 €/m |
-| Vergrabene Fundstücke, 36 pro Welt | 150 bis 500 € |
-| Welt geschafft | 1.000 € bis 7.000 € |
-
-Dazu kommen die [Ziele jeder Welt](Welten), Sprünge, Flips, Runden und Schneeräumen.
-
-**Fundstücke:** Quietscheente 150 €, Oma ihr Klo 200 €, Dino-Knochen 250 €, Goldklumpen 400 €, Schatztruhe 500 €.
+- Erz: 60 bis 4.500 € pro m³
+- Ausgrabungen: 3.000 bis 10.000 €
+- Ölquellen: zahlen von allein weiter
+- Laster voll machen: 500 €
+- Abladeplatz beliefern: 45 € pro m³
+- Bäume fällen: 25 €, Stämme verkaufen: 60 €
+- Schnee räumen auf dem Schneepass
+- Aufgaben oben links, Sprünge, Flips und Runden
+- Welt geschafft: 1.000 € in der ersten, jede weitere 1.000 € mehr
+- 36 vergrabene Fundstücke pro Karte: 150 bis 500 €
 
 ## Aufträge
 

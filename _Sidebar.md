@@ -9,6 +9,9 @@
 - [Geld und Aufträge](Geld-und-Jobs)
 - [Händler und Werkstatt](Fahrzeuge)
 - [Modi und Mehrspieler](Modi-und-Mehrspieler)
+- [Landwirtschaft](Landwirtschaft)
+- [Firma und Bauhof](Firma-und-Bauhof)
+- [Große Maschinen](Grosse-Maschinen)
 - [Hilfe](Hilfe)
 - [Mitbauen](Mitbauen)
 

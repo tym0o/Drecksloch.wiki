@@ -15,6 +15,6 @@ Was in welcher Datei steckt und welche Regeln gelten, steht in der [CLAUDE.md](h
 - Alle Skripte teilen sich ihre Namen. Jeden Namen ganz oben nur einmal vergeben und die Reihenfolge in `index.html` nicht ändern.
 - Spielstände müssen nach Updates weiter laden. Gespeicherte Schlüssel und Feldnamen nicht umbenennen.
 - Die Formeln fürs Gelände nicht ändern, sonst verschieben sich alte Welten.
-- Ändert sich ein Nachrichtenformat im Mehrspieler, `NV` hochzählen.
+- Ändert sich ein Nachrichtenformat im Mehrspieler, `NV` hochzählen, auf dem Hof `HV`.
 
 Der Code ist nicht frei verwendbar, Details in der [Lizenz](https://github.com/tym0o/Drecksloch/blob/main/LICENSE.md).

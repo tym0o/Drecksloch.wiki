@@ -2,8 +2,8 @@
 2. Du sitzt im Bagger. Die Maus zielt den Arm, linke Taste halten gräbt.
 3. Ist der Löffel voll, schwenk über den Laster und drück nochmal. Ein voller Laster bringt 300 €.
 4. Oben links stehen deine nächsten Ziele, jedes gibt Geld.
-5. Mit **Tab** steigst du in die Maschine daneben um, mit **U** steigst du aus und läufst.
-6. Das große Ziel: Alle Maschinen gleichzeitig auf die Platte vor dem Tor am anderen Ende der Welt stellen. Dann ist die nächste Welt frei.
+5. Mit **Tab** steigst du in die Maschine daneben um, mit **F** steigst du aus und läufst.
+6. Das große Ziel: Alle Maschinen gleichzeitig auf die Platte vor dem Tor am anderen Ende der Welt stellen. Die anderen Welten sind trotzdem von Anfang an offen, nur in Knallhart musst du sie so freischalten.
 
 Auf der Wiese stehen dir nur zwei Erdwälle im Weg. Grab sie durch oder bau eine Rampe.
 
