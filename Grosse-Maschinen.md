@@ -2,7 +2,7 @@
 
 ## Schaufelradbagger
 
-Beim Händler unter „Schaufelräder“. Im Tagebau steht er an der Wand, in anderen Welten holst du ihn über die drei Punkte, „Schaufelrad holen“. Hinlaufen, F steigt ein.
+Beim Händler unter „Schaufelräder“. Im Tagebau steht er an der Wand, in anderen Welten im Maschinenpark. Hinlaufen, F steigt ein.
 
 | Taste | Wirkung |
 |---|---|
@@ -15,7 +15,7 @@ Rad an, langsam ran an die Wand und schwenken. Das Material kommt hinten raus: i
 
 ## Mobilkran
 
-Über die drei Punkte, „Mobilkran holen“, dann hinlaufen und F.
+Er steht im Maschinenpark links vom Bauhof, hinter den Containern. Hinlaufen und F. Hast du ihn irgendwo stehen lassen, holt ihn der Ring an seinem Stellplatz zurück.
 
 | Taste | Wirkung |
 |---|---|
@@ -26,8 +26,15 @@ Rad an, langsam ran an die Wand und schwenken. Das Material kommt hinten raus: i
 
 Haken auf das Baumaterial runterlassen, dann hängt es. Über dem grünen Rahmen absetzen.
 
-## Fuhrpark
+## Spezialfahrzeuge
 
-Beim Händler stellt „Noch eine“ eine weitere Maschine vor den Bauhof, bis zu zwölf insgesamt. „Eine verkaufen“ bringt den halben Preis. Deine Serienmaschinen behältst du immer.
+Stehen beim Händler bei den normalen Maschinen und kommen an deren Platz.
 
-Aussteigen (F), hinlaufen, wieder F: Du sitzt in der anderen, die bisherige bleibt stehen. Ladung und Tank behält jede für sich. Abgestellte Kipper kannst du schon mal vollmachen. Im Mehrspieler gibt es den Fuhrpark nicht.
+| Maschine | Platz | Kann |
+|---|---|---|
+| Quad | Bike | Kippt nicht um, zieht die steilsten Hänge hoch und wühlt sich durch Matsch |
+| Grader | Raupe | Doppelt so schnell, zieht in einem Rutsch einen fertigen Feldweg |
+| Betonmischer | Kipper | Holt am Silo Beton. Beim Abkippen füllt er Löcher glatt auf, und die Platte trägt sofort |
+| Tieflader | Kipper | Nimmt eine andere Maschine huckepack: danebenstellen und E (am Handy der Huckepack-Knopf), genauso wieder abladen |
+| Teleskoplader | Radlader | Kippt höher und weiter, lenkt mit allen vier Rädern |
+| Schwimmbagger | Bagger | Schwimmt und baggert vom Wasser aus |

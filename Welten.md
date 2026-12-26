@@ -17,7 +17,7 @@ Jede Welt hat einen Abladeplatz, der 45 € pro m³ zahlt. Im Menü wechselst du
 
 ## Welten
 
-Alle sind 416 mal 416 m groß. Das Erztal ist von Anfang an offen.
+Alle sind 416 mal 416 m groß, nur das Riesenland ist mit 614 mal 614 m mehr als doppelt so groß. Das Erztal ist von Anfang an offen.
 
 | Welt | Besonderheit | Erz | Im Boden liegt |
 |---|---|---|---|
@@ -28,8 +28,24 @@ Alle sind 416 mal 416 m groß. Das Erztal ist von Anfang an offen.
 | Tiefer Wald | Sägewerk: 140 € pro Stamm. Urwaldriesen geben sechs Stämme | Kupfer, Silber, Kohle | Dampflok |
 | Steinbruch | Bis zu zwölf Ladungen legen und in Reihe zünden | Marmor, Eisen, Kohle | Ufo |
 | Erztal | Klamm, zwei Berge, Bergsee | Kohle bis Smaragd | |
+| Grauhausen | Alte Häuser abreißen, Schutt wegfahren, neu bauen | | |
+| Riesenland | Alles auf einmal: zwei Berge mit Schnee, Strom, Urwald, Dünen, Strand und Meer, dazu sechs Außenposten | alles von Ton bis Smaragd | Raddampfer |
+
+**Wetter:** Etwa alle sieben Minuten zieht etwas durch: Schauer, Gewitter und Nebel auf Wiese, im Wald und im Erztal, Staubstürme in Steinbruch und Tagebau. Regen wäscht die Maschinen, der Boden glänzt nass, und danach steht manchmal ein Regenbogen am Himmel. Abschalten geht in den Einstellungen unter Grafik.
 
 **Ausgrabungen:** Auf der Karte zeigt das lila Fragezeichen, wo. Erde wegbaggern, bis fast alles frei ist. Das gibt einmal 3.000 bis 10.000 €.
+
+### Riesenland
+
+Der Bauhof liegt in der Mitte, von dort führen Wege überallhin. Beim Wechsel ins Riesenland oder zurück lädt das Spiel einmal kurz neu, dein Stand bleibt erhalten.
+
+- **Außenposten:** Steinhof, Waldhütte, Bergstation, Südhütte, Oase und Hafen. Wer das erste Mal hinfährt, bekommt 800 €. Danach kommst du im Menü unter „Erz“ direkt hin. Überall gibt es Sprit und ein Schottersilo, der Hafen kauft auch Erz.
+- **Berge:** Auf das Riesenhorn (rund 60 m) und den Zahn führen Wege. Felsriegel sperren sie: Bagger davorstellen und wegmeißeln, ein kleiner Bagger braucht gut zwei Minuten. Die dicken Brocken gehen mit Dynamit oder Presslufthammer weg.
+- **Mehrspieler:** Jeder Gast bekommt einen Außenposten als eigenen Hof, mit seinem Namen und seiner Farbe.
+
+**Fahren:** Wer auf festem Boden länger geradeaus Vollgas gibt, schaltet hoch und wird bis zu einem Viertel schneller. Bergab schiebt das Gewicht mit.
+
+![Riesenland](https://raw.githubusercontent.com/tym0o/Drecksloch/main/screenshots/17-riesenland.jpg)
 
 ## Erz und Erztal
 
@@ -62,23 +78,15 @@ Erz gibt es in jeder Welt, im Erztal am meisten. Ein Zieltor hat das Erztal nich
 
 Im Tiefschnee sinkst du ein. Der Kipper hat auf dem Schneepass einen Pflug und schiebt den Schnee beim Vorwärtsfahren nach rechts weg. Auf den Wegen gibt es dafür Geld, auf Teer bleibt kein Schnee liegen. Das Schneebrett über der Passstraße sprengst du mit Dynamit ab, den Rest räumen Raupe und Bagger. Auf Eis rutscht alles.
 
-
-**Radlader (Taste 7):** Knicklenker, 3 m³ Schaufel. Halten senkt die Schaufel, dann vorwärts in einen Haufen fahren füllt sie (fester Boden nur dünn, Fels gar nicht). Loslassen bringt sie in Fahrhöhe. „Auskippen“ (Leertaste) hebt den Arm und kippt, am besten über einen Kipper. Leer, Schaufel unten und rückwärts fahren zieht die Fläche glatt.
-
-
-**Steinbruch:** Unten der Kessel mit Felsstufen zum Graben, dann ein Fluss und dahinter der steile Hang mit dem Dorf. Mit der Trasse eine Serpentine abstecken.
-
-**Aufträge:** Im Pausenmenü unter „Aufträge“ liegen drei Karten (nur Karriere und Knallhart). Annehmen, dann zeigt ein Lichtstrahl den Ort und oben links steht der Stand. Das Geld fließt schon unterwegs (70 %), der Rest kommt am Schluss. Sterne: geschafft, sauber gemacht, unter der Wunschzeit. Sterne geben Ruf, Ruf schaltet die nächsten Aufträge frei. Im Mehrspieler zählt der Gastgeber. Die Großaufträge kommen zum Schluss, dafür zahlen sie 5.000 bis 60.000 €.
-
-Beim Abkippen losfahren: Der Kipper streut dann eine gleichmäßige Schicht (15 cm) statt eines Haufens. Der Belag unter der Maschine zählt: Feldweg +10 %, Schotterpiste +25 %, Teer +50 % Tempo. Ein voller Kipper fährt Feldweg und Schotter langsam kaputt, Walzen repariert das.
-
-**Trasse:** Mit „Pflock setzen“ (Taste P, hinter den drei Punkten) steckst du Pflöcke ab. Ab zwei Pflöcken liegt ein grünes Gitter auf Sollhöhe, dazu Linien am Boden: blau = auffüllen, rot = abtragen. Die Straße ist 5 m breit. Neben einem Pflock ändern „höher“ und „tiefer“ (Punkt und Komma) die Höhe um 25 cm. Die Raupe hält mit „Ebnen“ (Leertaste) auf der Trasse die Sollhöhe samt Gefälle. Ist ein Stück zu 90 % geteert, gibt es Mittel- und Randlinien. Ab 80 % Wert zahlt das Spiel: Schotter 8 €/m, Teer 20 €/m, jedes Stück nur einmal.
-
 ## Holz
 
 1. Mit dem Holzfäller nah an einen Baum fahren und draufklicken. Er sägt ihn ab und macht zwei bis drei Stämme draus.
 2. Stämme anklicken, er greift bis zu drei.
 3. Auf den Kipper klicken, dann liegen sie auf der Ladefläche.
 4. Am Abladeplatz abkippen: 60 € pro Stamm. Das Sägewerk im Tiefen Wald zahlt 140 €.
+
+## Ruinen
+
+In jeder Welt außer Grauhausen steht ein altes Gebäude mit gelbem Schild „Darf weg!“. Reiß es ab, egal womit: rammen, graben, Birne, Zange oder Dynamit. Sind gut vier Fünftel unten, gibt es die Prämie, je nach Welt 900 bis 3.500 €. Den Schutt nimmt die Abladefläche vor dem Tor, für gut die Hälfte von dem, was der Recyclinghof zahlt. „Platt machen“ stellt die Ruine wieder hin. Hast du an der Stelle in einem alten Spielstand schon gegraben, bleibt sie weg.
 
 ![Tiefer Wald](https://raw.githubusercontent.com/tym0o/Drecksloch/main/screenshots/12-tiefer-wald.jpg)

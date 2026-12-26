@@ -10,14 +10,17 @@ Vier Tasten reichen, unten rechts steht immer, was sie gerade tun:
 | Q halten | Aktionsrad: Maus auf ein Feld, loslassen. Kurz tippen lässt es offen |
 | C | Kabinensicht an oder aus |
 | M | Karte klein, groß, aus |
+| O | Fotomodus |
 | Maus halten, Leertaste | Arbeiten, siehe unten |
 | Rechte Maustaste ziehen, Mausrad | Kamera drehen, zoomen (auch Bild auf und Bild ab) |
 | Shift, Leertaste zu Fuß | Rennen, springen |
 | Esc | Menü |
 
+Zu Fuß hast du im Menü (Q oder drei Punkte) drei Werkzeuge, E schaltet sie an und aus. Der **Pinsel** malt Linien auf Teer, nochmal auswählen wechselt zwischen Linie, gestrichelt und wegwischen. Der **Presslufthammer** macht Steine und Felsen klein und bricht Teer auf. Die **Motorsäge** fällt Bäume, auch dicke. Im Mehrspieler sehen die anderen, was du in der Hand hast.
+
 Im Aktionsrad steckt alles Seltene: Licht, Handbremse, Sollhöhe, Dynamit, Pumpe, Pflöcke, Brecher, Kran, Schaufelrad, Teermaschine, Ton.
 
-Wer Tasten mag, kann weiter direkt drücken: R befreien (Abschleppdienst 150 €, in Knallhart 500 €), N Motor, H Handbremse, V Licht, L langsam graben, O Planierlöffel, Z Sollhöhe, Y und X Löffel neigen, 8 Pumpe, 9 Dynamit (mit Shift zünden), P Pflock, G Tor oder winken, Tab Maschine daneben, 1 bis 7 direkt wechseln (Sandbox und Mehrspieler), Enter Chat. B und T gibt es nur in der Sandbox.
+Wer Tasten mag, kann weiter direkt drücken: R befreien (Abschleppdienst 150 €, in Knallhart 500 €), N Motor, H Handbremse, V Licht, L langsam graben, O Planierlöffel, Z Sollhöhe, Y und X Löffel neigen, 8 Pumpe, 9 Dynamit (mit Shift zünden), P Pflock, G Tor oder winken, Tab Maschine daneben, 1 bis 7 zur Maschine (Sandbox: direkt rein, sonst mit dem Bauwagen hin), Enter Chat. B und T gibt es nur in der Sandbox.
 
 Am Handy und iPad: Unten rechts stehen Einsteigen und das Besondere der Maschine als Knöpfe, die drei Punkte öffnen alles andere, in der Sandbox auch die Maschinenauswahl. Am Handy wird quer gespielt, hochkant hält das Spiel an. Joystick zum Fahren, Finger halten zum Arbeiten, zwei Finger für die Kamera.
 

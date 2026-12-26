@@ -1,6 +1,10 @@
 ## Bauhof
 
-Hier fängt jede Welt an. Lauf oder fahr in einen gelben Kreis und drück F oder den Knopf unten rechts.
+Hier fängt jede Welt an. Vom Tor aus gesehen steht links die Werkstatt, rechts der Händler, hinten Currywurst, Büro und Umkleide. In der Mitte ist Platz zum Rangieren. An der Straße links liegen Tanke, Waschplatz, Baustoffe und Maschinenpark, rechts Silo, Weltenbus und Erzankauf.
+
+Der **Hofplan** (am Denkmal oder im Aktionsmenü) zeigt alles auf einen Blick und bringt dich zu Fuß hin. In Knallhart sagt er nur, wo es langgeht.
+
+Lauf oder fahr in einen gelben Kreis und drück F oder den Knopf unten rechts.
 
 | Kreis | Was es gibt |
 |---|---|
@@ -10,7 +14,9 @@ Hier fängt jede Welt an. Lauf oder fahr in einen gelben Kreis und drück F oder
 | Firma | Name, Logo und Farbe deiner Firma, Bauprojekte |
 | Umkleide | Deine Figur anziehen |
 | Weltenbus | Welt wechseln |
-| Currywurst | 4 €, danach rennst du 90 Sekunden schneller |
+| Currywurst | 4 €, danach rennst du 90 Sekunden schneller. Nach der ersten ist Schluss, sonst platzt du |
+
+**Ausrauben:** Steh zu Fuß neben jemandem vom Bauhof und drück E oder den gelben Knopf. Das bringt 250 €. Mit noch mal E macht die Banane Peng. Der Überfallene rennt weg und ist eine Dreiviertelminute fort, so lange ist seine Station zu. Noch mal ausrauben kannst du ihn erst nach fünf Minuten, der Knopf zählt runter.
 
 Jede Maschine hat ein eigenes Feld mit ihrem Namen auf dem Beton. Dort steht sie in neuen Welten, nach „Platt machen“ und nach dem Abschleppen.
 

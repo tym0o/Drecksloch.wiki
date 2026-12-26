@@ -1,6 +1,6 @@
 ## Festgefahren
 
-In Sumpf, Treibsand und Lava sinkst du ein, und Gas geben macht es schlimmer. Steckst du fest, hilft nur Ziehen:
+In Sumpf und Treibsand sinkst du ein, und Gas geben macht es schlimmer. Steckst du fest, hilft nur Ziehen:
 
 1. Eine andere Maschine auf festen Boden stellen, höchstens 32 m entfernt. Das Bike kann nicht ziehen.
 2. In der festen Maschine F drücken, in der anderen „Seilwinde“ im Aktionsrad. Das geht aus beiden Maschinen.
@@ -14,7 +14,7 @@ Alternative: Schotter drunterkippen oder mit R den Abschleppdienst rufen.
 Über das Aktionsrad (**Q** halten) den Tankwagen rufen oder zur Tanke auf dem Bauhof fahren.
 
 **Es ruckelt**
-Im Menü unter „Einstellungen“ und „Grafik“ die Stufe Niedrig nehmen. Am meisten bringen Schatten aus und weniger Auflösung.
+Ruckelt es, nimm im Hauptmenü oder im Pausenmenü unter „Einstellungen“ die Stufe Niedrig. Am meisten bringen Schatten aus und weniger Auflösung. Bei „Von allein sparen, wenn es ruckelt“ regelt das Spiel Schärfe, Schatten und Gras selbst und dreht sie wieder hoch, sobald es flüssig läuft. „FPS anzeigen“ zeigt auch die Dichte (Bildpunkte) und die Sparstufe von 0 bis 3. Im Stromsparmodus macht das iPad höchstens 30 Bilder. Der „Leistungstest“ darunter misst, was auf deinem Gerät bremst.
 
 **Kein Ton**
 Einmal ins Bild tippen oder klicken, vorher gibt der Browser den Ton nicht frei. Dann im Pausenmenü nachsehen. Am iPad auch prüfen, ob es stumm geschaltet ist.

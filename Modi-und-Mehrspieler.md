@@ -10,6 +10,10 @@
 
 Jeder Modus hat einen eigenen Spielstand. Wechseln geht im Hauptmenü unter „Baggern“.
 
+### Erste Schritte und Hilfe
+
+**Tutorial:** Im Menü unter „Hilfe“ liegen elf kurze Kapitel, von den ersten Schritten bis zum eigenen Haus. Es zeigt immer einen Schritt oben links und hakt ihn von allein ab, überspringen geht jederzeit. Beim allerersten Spiel startet das erste Kapitel von selbst.
+
 ### Cheats in der Sandbox
 
 Im Menü unter „Cheats“ stellst du Einsinken, Tempo, Löffelgröße, Arm, Mondschwerkraft und Fliegen ein.
@@ -22,9 +26,10 @@ Im Menü unter „Cheats“ stellst du Einsinken, Tempo, Löffelgröße, Arm, Mo
 
 ## Mehrspieler
 
-1. Einer geht im Hauptmenü auf „Mehrspieler“ und dann „Aufmachen“. Es erscheint ein Code mit fünf Zeichen.
+1. Einer geht im Hauptmenü auf „Mehrspieler“, sucht aus, was gespielt wird (Baustelle, Bagger-Duell oder Landwirtschaft), und drückt „Aufmachen“. Es erscheint ein Code mit fünf Zeichen.
 2. Die anderen geben den Code ein oder öffnen den Link aus „Einladung kopieren“.
-3. Jeder nimmt sich eine Maschine. Besetzte sind ausgegraut.
+3. Wer dazukommt, steht zu Fuß vorm Bauhof und sucht sich eine Maschine aus: hinlaufen und F, oder direkt 1 bis 7. Bis zu zehn Leute passen auf eine Baustelle.
+4. Auch zwei Bagger oder drei Kipper gehen gleichzeitig. Ist keine Maschine der Art frei, stellt der Bauhof ein Leihgerät hin. Leihgeräte werden nicht gespeichert und verschwinden, wenn sie eine Weile keiner fährt.
 
 - Gespielt wird die Welt vom Gastgeber, gespeichert wird nur bei ihm. Deinen eigenen Spielstand bekommst du danach zurück.
 - Wer aussteigt, läuft für alle sichtbar herum. Seine Maschine bleibt für ihn reserviert.
@@ -33,6 +38,32 @@ Im Menü unter „Cheats“ stellst du Einsinken, Tempo, Löffelgröße, Arm, Mo
 - Nur der Gastgeber wechselt die Welt. Schließt er, ist für alle Schluss.
 - Die Browser verbinden sich direkt, deshalb sehen Mitspieler technisch deine IP-Adresse. Spiel nur mit Leuten, die du kennst.
 - In manchen Schul- und Firmennetzen klappt die Verbindung nicht.
+
+### Ideen einschicken
+
+Im Hauptmenü auf die Karte „💡 Hast du eine Idee?“ tippen, Idee reinschreiben, Name ist freiwillig, Abschicken.
+
+### Offline spielen
+
+In der App läuft das Spiel auch ohne Internet. Mehrspieler, Chat, Ideen und Cloud-Sicherung brauchen Netz: Offline sind sie grau, und ein Tipp sagt Bescheid.
+
+### Chat für alle
+
+Im Hauptmenü auf „Chat“ tippen. Lesen kann jeder. Zum Schreiben erst unter „Konto und Sicherung“ ein Konto anlegen oder anmelden, dann steht dein Kontoname an jeder Nachricht.
+
+### Fotomodus
+
+O oder „Foto“ im Aktionsmenü. Die Baustelle bleibt stehen, im Mehrspieler läuft sie weiter. Ziehen dreht die Kamera, das Rad oder zwei Finger zoomen, W A S D und die rechte Maustaste schieben, Q und E gehen runter und hoch. Dazu gibt es Zoom, Kippen, Tageszeit, Filter, Format, dunklen Rand und Stempel. Leertaste oder der runde Knopf knipst, danach speichern oder am Handy teilen. Esc geht zurück.
+
+### Emotes
+
+Im Mehrspieler unter Q (Aktionsrad) oder im Pausenmenü „Emote“ wählen, dann einen Spruch antippen. Alle sehen ihn kurz über deiner Maschine und im Chat.
+
+### Eskalation
+
+Nur im Mehrspieler: Der Gastgeber drückt im Mehrspieler-Fenster bei „Eskalation“ auf „Starten“. Oben links steht dann für alle, wie viel ihr zusammen bewegen müsst. Jede Stufe will doppelt so viel und bringt Lohn. „Beenden“ hört auf, gespeichert wird die Runde nicht.
+
+Gegeneinander geht auch: [Bagger-Battle und Duell](Bagger-Battle).
 
 ## Konto und Sicherung
 
